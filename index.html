@@ -627,11 +627,11 @@
         <aside class="stats-board" aria-label="Tap statistics">
           <div class="board-row">
             <span class="board-label" id="packagesLabel">Packages</span>
-            <span class="board-value" id="packageCount">4</span>
+            <span class="board-value" id="packageCount">5</span>
           </div>
           <div class="board-row">
             <span class="board-label" id="casksLabel">Casks</span>
-            <span class="board-value" id="caskCount">4</span>
+            <span class="board-value" id="caskCount">5</span>
           </div>
           <div class="board-row">
             <span class="board-label" id="latestLabel">Latest</span>
@@ -655,6 +655,22 @@
 
     <script>
       const SNAPSHOT = [
+        {
+          "type": "cask",
+          "token": "colab-playground",
+          "version": "0.7.0",
+          "name": "Colab Playground",
+          "desc": "Desktop client for managing Google Colab runtimes",
+          "homepage": "https://github.com/scarletkc/colab-playground",
+          "app": "colab-playground-aarch64-apple-darwin/Colab Playground.app",
+          "architectures": [
+            {
+              "name": "Apple Silicon",
+              "url": "https://github.com/scarletkc/colab-playground/releases/download/v0.7.0/colab-playground-aarch64-apple-darwin.zip",
+              "sha256": "55de6ccb664c340dcf571e5b1f491966bf889c75c3c7867a31bf934ee9e8e166"
+            }
+          ]
+        },
         {
           "type": "cask",
           "token": "github-stars-manager",

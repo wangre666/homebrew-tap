@@ -3,9 +3,10 @@
 ## About
 
 This repository is a Homebrew tap for macOS apps maintained by wangre666. It
-currently publishes casks for GitHub Stars Manager, shandianshuo, TieZ
-Clipboard, and WeChatBridge, and provides a GitHub Pages catalog with
-versions, install commands, upstream links, and architecture checksums.
+currently publishes casks for Colab Playground, GitHub Stars Manager,
+shandianshuo, TieZ Clipboard, and WeChatBridge, and provides a GitHub Pages
+catalog with versions, install commands, upstream links, and architecture
+checksums.
 
 ## GitHub Pages
 

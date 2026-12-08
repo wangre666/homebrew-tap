@@ -11,4 +11,9 @@ cask "colab-playground" do
   depends_on arch: :arm64
 
   app "colab-playground-aarch64-apple-darwin/Colab Playground.app"
+
+  postflight_steps do
+    run "/usr/bin/xattr",
+        args: ["-dr", "com.apple.quarantine", "{{appdir}}/Colab Playground.app"]
+  end
 end

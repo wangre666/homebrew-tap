@@ -1,6 +1,6 @@
 cask "colab-playground" do
-  version "0.7.0"
-  sha256 "55de6ccb664c340dcf571e5b1f491966bf889c75c3c7867a31bf934ee9e8e166"
+  version "0.8.0"
+  sha256 "9ef6b3f05a88989cf1f3ba6325f3a56bb24af47db37bbe9b59cba7dd8460f144"
 
   url "https://github.com/scarletkc/colab-playground/releases/download/v#{version}/colab-playground-aarch64-apple-darwin.zip"
   name "Colab Playground"

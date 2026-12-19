@@ -1,14 +1,14 @@
 cask "shandianshuo" do
-  version "0.8.2"
+  version "0.8.3"
 
   on_arm do
     url "https://github.com/shandianshuo/shandianshuo-releases/releases/download/v#{version}/shandianshuo_#{version}_arm64.dmg"
-    sha256 "0084ee59ce1fa0fc2a7a21da5254e6a215e939f0d7095224495be6537341cee7"
+    sha256 "f3b9feda1ef004e250dc39f182ab67f9f44ea55d796a48a06a8351f9c5d780f0"
   end
 
   on_intel do
     url "https://github.com/shandianshuo/shandianshuo-releases/releases/download/v#{version}/shandianshuo_#{version}_x64.dmg"
-    sha256 "a1d79f5879ba3afb692a3d9f29768aaf50c975d77a956191547aeadf945fac01"
+    sha256 "2a8f94ef6d48629ad4047681fa82825c21c879ba0a48570e4ece41a6344cbca2"
   end
 
   name "闪电说"

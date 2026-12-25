@@ -1,14 +1,14 @@
 cask "github-stars-manager" do
-  version "0.9.2"
+  version "0.9.5"
 
   on_intel do
     url "https://github.com/AmintaCCCP/GithubStarsManager/releases/download/v#{version}/GitHub.Stars.Manager-#{version}.dmg"
-    sha256 "634cc48333aaf44e580a4d90d9abbdaa49f53862a07bead627b6d8b7fe8c8678"
+    sha256 "e4039116ad95bf65fdb5dcbbb72bd430f3db87cc1fe948758d4723882d554bdf"
   end
 
   on_arm do
     url "https://github.com/AmintaCCCP/GithubStarsManager/releases/download/v#{version}/GitHub.Stars.Manager-#{version}-arm64.dmg"
-    sha256 "c7c9f78fd584e2607b7aa54b54bc8a872a3e855b086c48d580b0a8bbad7001c8"
+    sha256 "9e3710b3b571f969be9b82f54e1f15004ca33c548fb2b752200a8812cabae7c9"
   end
 
   name "GitHub Stars Manager"

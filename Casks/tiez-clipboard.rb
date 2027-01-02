@@ -1,14 +1,14 @@
 cask "tiez-clipboard" do
-  version "0.1.3"
+  version "1.0.0"
 
   on_intel do
     url "https://github.com/jimuzhe/tiez-clipboard/releases/download/mac-v#{version}/TieZ_#{version}_x64.dmg"
-    sha256 "8b99d930010fe3a98cc1dbdbbdef0e2f74db04a1be038a5796e7238469a2b2a3"
+    sha256 "6643f8b091116ea34bacfbc9b55073b571bd8f2a4848f6798ca0a34d833c375a"
   end
 
   on_arm do
     url "https://github.com/jimuzhe/tiez-clipboard/releases/download/mac-v#{version}/TieZ_#{version}_aarch64.dmg"
-    sha256 "054093aac9da246a3c6782300b70e120f5bd33bc8327df304b0b5ec5f4ab6c6d"
+    sha256 "569a19d55c22fd887f4e8e7103fea29149b87b6b8e2b325c0158cdab54eadb1d"
   end
 
   name "TieZ"
